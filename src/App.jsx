@@ -14,13 +14,13 @@ export function App() {
 
   function changeNum() {
      const x = Math.floor(Math.random() * 101)
-    setNum((prev) => prev = x)
+    setNum(x)
    
   }
 
   function changeColor() {
     let newColor = createColorRGB();
-    setColor((prev) => prev = `rgb(${newColor.r}, ${newColor.b}, ${newColor.g})`) 
+    setColor(`rgb(${newColor.r}, ${newColor.g}, ${newColor.b})`) 
   }
   
  
