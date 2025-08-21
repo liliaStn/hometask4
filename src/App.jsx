@@ -45,12 +45,12 @@ export function App() {
 
       <h2>task 2</h2>
       <h3>Number: {num}</h3>
-      <button onClick={changeNum}> push</button>
+      <button onClick={changeNum}> change number</button>
 
 
       
       <h2>task 3</h2>
-      <button onClick={changeColor}> push</button>
+      <button onClick={changeColor}> change color</button>
       <p style={{ color: color}}>React спрощує створення інтерактивних інтерфейсів. Вам потрібно лише описати, як різні частини інтерфейсу виглядають у кожному стані вашого додатку і React ефективно оновить та відрендерить лише потрібні компоненти, коли ваші дані зміняться. </p>
      
       
